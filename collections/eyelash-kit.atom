@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://kozopk.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://kozopk.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://kozopk.com/collections/eyelash-kit.atom"/>
+  <title>Kozo</title>
+  <updated>2026-04-30T18:31:09+05:00</updated>
+  <author>
+    <name>Kozo</name>
+  </author>
+  <entry>
+    <id>https://kozopk.com/products/15534684045385</id>
+    <published>2026-04-30T18:31:09+05:00</published>
+    <updated>2026-04-30T18:31:09+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/30d-eyelashes-extensions-kit"/>
+    <title>30D eyelashes extensions kit</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/2D36F0A6-25BB-4CD5-B96E-8F93A5C877A2.jpg?v=1777555451"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2100.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>✨ What’s Included:</span></p>
+<ul>
+<li><span>200 soft, lightweight cluster lashes for customizable volume</span></li>
+<li><span>Strong-hold bond for secure application</span></li>
+<li><span>Sealant to lock in your lashes and extend wear</span></li>
+<li><span>Precision tweezers for easy, mess-free placement</span></li>
+</ul>
+<p> </p>
+<p><span>💖 Why You’ll Love It:</span></p>
+<ul>
+<li><span>Natural to dramatic looks – create your perfect style</span></li>
+<li><span>Lightweight and comfortable for all-day wear</span></li>
+<li><span>Long-lasting hold with a seamless finish</span></li>
+<li><span>Easy DIY application – no salon visit needed</span></li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://kozopk.com/products/15534684045385</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">2100.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

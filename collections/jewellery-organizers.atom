@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://kozopk.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://kozopk.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://kozopk.com/collections/jewellery-organizers.atom"/>
+  <title>Kozo</title>
+  <updated>2026-11-06T21:26:25+05:00</updated>
+  <author>
+    <name>Kozo</name>
+  </author>
+  <entry>
+    <id>https://kozopk.com/products/15533867991113</id>
+    <published>2026-11-06T21:26:25+05:00</published>
+    <updated>2026-11-06T21:26:25+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/5-layers-premium-jewelry-organizer"/>
+    <title>5 layers Premium Jewellery Organizer</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.04.41AM.jpg?v=1777408504"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            8500.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>Description </div>
+<div>✨ Key Features:</div>
+<div><span> • Premium Quality Build: Crafted with high-quality materials for durability and a refined, luxurious finish</span></div>
+<div><span> • Large Capacity: Multiple compartments and drawers to store rings, earrings, necklaces, bracelets, and more</span></div>
+<div><span> • Smart Organization: Keeps your jewelry tangle-free, scratch-free, and easy to access</span></div>
+<div><span> • Elegant Design: Stylish exterior with modern detailing, perfect for display on any vanity</span></div>
+<div><br></div>
+<div>📏 Size:</div>
+<div><span> • Height: 9.57 inches</span></div>
+<div><span> • Width: 7.87 inches</span></div>
+<div><br></div>
+<div>Whether for personal use or as a thoughtful gift, this jewelry organizer is the perfect blend of functionality, protection, and sophisticated design.</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://kozopk.com/products/15533867991113</id>
+      <title>Pink</title>
+      <s:price currency="PKR">8500.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533867991113</id>
+      <title>Blue</title>
+      <s:price currency="PKR">8500.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533867991113</id>
+      <title>Black</title>
+      <s:price currency="PKR">8500.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15534673952841</id>
+    <published>2026-04-30T18:01:48+05:00</published>
+    <updated>2026-04-30T18:01:48+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/2-layers-jewelry-organizer"/>
+    <title>2 layers jewellery organizer</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/027978E2-DC6E-4396-AB03-D5922929607E.jpg?v=1777553713"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            3500.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Description <br>✨ Key Features:<br> • Premium Quality Build: Crafted with high-quality materials for durability and a refined, luxurious finish<br> • Large Capacity: Multiple compartments and drawers to store rings, earrings, necklaces, bracelets, and more<br> • Smart Organization: Keeps your jewelry tangle-free, scratch-free, and easy to access<br> • Elegant Design: Stylish exterior with modern detailing, perfect for display on any vanity</p>
+<p>Whether for personal use or as a thoughtful gift, this jewelry organizer is the perfect blend of functionality, protection, and sophisticated design.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://kozopk.com/products/15534673952841</id>
+      <title>Pink</title>
+      <s:price currency="PKR">3500.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15534673952841</id>
+      <title>White</title>
+      <s:price currency="PKR">3500.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

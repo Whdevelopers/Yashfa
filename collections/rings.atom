@@ -1,0 +1,751 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://kozopk.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://kozopk.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://kozopk.com/collections/rings.atom"/>
+  <title>Kozo</title>
+  <updated>2026-11-06T20:53:30+05:00</updated>
+  <author>
+    <name>Kozo</name>
+  </author>
+  <entry>
+    <id>https://kozopk.com/products/15533862092873</id>
+    <published>2026-11-06T20:53:30+05:00</published>
+    <updated>2026-11-06T20:53:30+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/pink-stones-ring"/>
+    <title>Pink stones ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.07.53AM.jpg?v=1777407571"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533862092873</id>
+      <title>6</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533862092873</id>
+      <title>7</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533858193481</id>
+    <published>2026-11-06T20:50:38+05:00</published>
+    <updated>2026-11-06T20:50:38+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/adjustable-pink-heart-ring"/>
+    <title>Adjustable pink heart ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.07.07AM_2.jpg?v=1777406863"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1450.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533858193481</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1450.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533861273673</id>
+    <published>2026-11-06T20:50:29+05:00</published>
+    <updated>2026-11-06T20:50:29+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/pink-flower-ring"/>
+    <title>Pink flower ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.07.48AM.jpg?v=1777407410"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1450.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533861273673</id>
+      <title>6</title>
+      <s:price currency="PKR">1450.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533861273673</id>
+      <title>7</title>
+      <s:price currency="PKR">1450.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15886464385097</id>
+    <published>2026-10-23T01:13:48+05:00</published>
+    <updated>2026-10-23T01:13:48+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/big-diamond-ring"/>
+    <title>Big diamond ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/IMG-5759.jpg?v=1792699937"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            950.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide <br>• Keep away from water, perfumes, and chemicals <br>• Store in a dry, soft pouch or box after use <br>• Clean gently with a soft cloth <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15886464385097</id>
+      <title>6/16</title>
+      <s:price currency="PKR">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15886464385097</id>
+      <title>7/17</title>
+      <s:price currency="PKR">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15886457438281</id>
+    <published>2026-10-23T01:09:57+05:00</published>
+    <updated>2026-10-23T01:09:57+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/two-set-rings"/>
+    <title>Two set rings</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/IMG-5760.jpg?v=1792699601"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            950.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide <br>• Keep away from water, perfumes, and chemicals <br>• Store in a dry, soft pouch or box after use <br>• Clean gently with a soft cloth <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15886457438281</id>
+      <title>6</title>
+      <s:price currency="PKR">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15886457438281</id>
+      <title>7</title>
+      <s:price currency="PKR">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15886448623689</id>
+    <published>2026-10-23T01:02:30+05:00</published>
+    <updated>2026-10-23T01:02:30+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/adjustable-pink-van-cleef-ring"/>
+    <title>Adjustable pink van cleef ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/773576B7-A28A-4453-A586-60CBE2220DA2.jpg?v=1792699274"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide <br>• Keep away from water, perfumes, and chemicals <br>• Store in a dry, soft pouch or box after use <br>• Clean gently with a soft cloth <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15886448623689</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15758855667785</id>
+    <published>2026-09-05T21:23:12+05:00</published>
+    <updated>2026-09-05T21:23:12+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/adjustable-rotating-ring"/>
+    <title>Adjustable Rotating ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/4ED77A76-E2F4-4AC3-9CAB-43EC037E50BE.jpg?v=1788625130"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1450.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide <br>• Keep away from water, perfumes, and chemicals <br>• Store in a dry, soft pouch or box after use <br>• Clean gently with a soft cloth <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15758855667785</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1450.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15691325571145</id>
+    <published>2026-08-25T21:16:36+05:00</published>
+    <updated>2026-08-25T21:16:36+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/adjustable-pink-heart-and-bow-ring"/>
+    <title>Adjustable Pink heart and bow ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/FullSizeRender_e9134392-0594-4393-950a-b105e2fba723.jpg?v=1787674387"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1450.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide <br>• Keep away from water, perfumes, and chemicals <br>• Store in a dry, soft pouch or box after use <br>• Clean gently with a soft cloth <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15691325571145</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1450.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533862846537</id>
+    <published>2026-04-29T01:23:11+05:00</published>
+    <updated>2026-04-29T01:23:11+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/rose-gold-stone-ring"/>
+    <title>Rose gold stone ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.09.37AM.jpg?v=1777407755"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533862846537</id>
+      <title>6</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533862846537</id>
+      <title>7</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533862486089</id>
+    <published>2026-04-29T01:21:52+05:00</published>
+    <updated>2026-04-29T01:21:52+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/silver-stones-ring"/>
+    <title>Silver stones ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.07.54AM.jpg?v=1777407670"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533862486089</id>
+      <title>6</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533862486089</id>
+      <title>7</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533861699657</id>
+    <published>2026-04-29T01:18:46+05:00</published>
+    <updated>2026-04-29T01:18:46+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/green-stones-ring"/>
+    <title>Green stones ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.07.48AM_2.jpg?v=1777407473"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533861699657</id>
+      <title>6</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533861699657</id>
+      <title>7</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533860913225</id>
+    <published>2026-04-29T01:16:26+05:00</published>
+    <updated>2026-04-29T01:16:26+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/adjustable-silver-heart-ring"/>
+    <title>Adjustable silver heart ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.07.45AM.jpg?v=1777407353"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1450.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533860913225</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1450.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533858553929</id>
+    <published>2026-04-29T01:09:37+05:00</published>
+    <updated>2026-04-29T01:09:37+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/big-pink-heart-ring"/>
+    <title>Big pink heart ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.07.11AM.jpg?v=1777406945"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533858553929</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533857767497</id>
+    <published>2026-04-29T01:07:15+05:00</published>
+    <updated>2026-04-29T01:07:15+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/red-heart-ring"/>
+    <title>Red Heart Ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.07.07AM.jpg?v=1777406761"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1450.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533857767497</id>
+      <title>6</title>
+      <s:price currency="PKR">1450.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533857767497</id>
+      <title>7</title>
+      <s:price currency="PKR">1450.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533856096329</id>
+    <published>2026-04-29T01:01:53+05:00</published>
+    <updated>2026-04-29T01:01:53+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/big-silver-stone-ring"/>
+    <title>Big silver stone ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.06.44AM.jpg?v=1777406466"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533856096329</id>
+      <title>6</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533856096329</id>
+      <title>7</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533855768649</id>
+    <published>2026-04-29T01:00:30+05:00</published>
+    <updated>2026-04-29T01:00:30+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/big-pink-stone-ring"/>
+    <title>Big pink stone ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.06.42AM_2.jpg?v=1777406338"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533855768649</id>
+      <title>6</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533855768649</id>
+      <title>7</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533854589001</id>
+    <published>2026-04-29T00:56:52+05:00</published>
+    <updated>2026-04-29T00:56:52+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/big-green-stone-ring"/>
+    <title>Big Green stone ring</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.05.17AM_2.jpg?v=1777406068"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Elegant and timeless, our rings are crafted with premium quality materials and finished with brilliant cubic zirconia for a stunning, diamond like sparkle. Designed for durability and everyday comfort, each piece comes beautifully presented in premium packaging perfect for gifting or personal wear.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533854589001</id>
+      <title>6</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533854589001</id>
+      <title>7</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

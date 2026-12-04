@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://kozopk.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://kozopk.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://kozopk.com/collections/bracelets.atom"/>
+  <title>Kozo</title>
+  <updated>2026-10-23T00:48:07+05:00</updated>
+  <author>
+    <name>Kozo</name>
+  </author>
+  <entry>
+    <id>https://kozopk.com/products/15886423588937</id>
+    <published>2026-10-23T00:48:07+05:00</published>
+    <updated>2026-10-23T00:48:07+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/pink-van-cleef-bracelet"/>
+    <title>Pink van cleef bracelet</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/75C16A73-3290-4943-B1B3-3E06AB7D2908.jpg?v=1792698385"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Graceful and stylish, our bracelets are crafted with premium quality materials and adorned with sparkling cubic zirconia for a refined, elegant look. Designed for comfort and durability, each piece is perfect for everyday wear or special occasions and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelets</s:tag>
+    <s:tag>Jewellery</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15886423588937</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">2200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533865893961</id>
+    <published>2026-04-29T01:31:32+05:00</published>
+    <updated>2026-04-29T01:31:32+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/rapunzal-bracelet"/>
+    <title>Rapunzel bracelet</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.10.02AM.jpg?v=1777408254"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Graceful and stylish, our bracelets are crafted with premium quality materials and adorned with sparkling cubic zirconia for a refined, elegant look. Designed for comfort and durability, each piece is perfect for everyday wear or special occasions and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelets</s:tag>
+    <s:tag>Jewellery</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533865893961</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">2200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533864779849</id>
+    <published>2026-04-29T01:28:29+05:00</published>
+    <updated>2026-04-29T01:28:29+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/tulips-bracelet"/>
+    <title>Tulips bracelet</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.09.55AM.jpg?v=1777408077"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Graceful and stylish, our bracelets are crafted with premium quality materials and adorned with sparkling cubic zirconia for a refined, elegant look. Designed for comfort and durability, each piece is perfect for everyday wear or special occasions and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelets</s:tag>
+    <s:tag>Jewellery</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533864779849</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">2200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533864157257</id>
+    <published>2026-04-29T01:27:10+05:00</published>
+    <updated>2026-04-29T01:27:10+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/pink-flowers-bracelet"/>
+    <title>Pink flowers bracelet</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.09.52AM_1.jpg?v=1777408004"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Graceful and stylish, our bracelets are crafted with premium quality materials and adorned with sparkling cubic zirconia for a refined, elegant look. Designed for comfort and durability, each piece is perfect for everyday wear or special occasions and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelets</s:tag>
+    <s:tag>Jewellery</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533864157257</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">2200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533863862345</id>
+    <published>2026-04-29T01:26:15+05:00</published>
+    <updated>2026-04-29T01:26:15+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/multi-stones-bracelet"/>
+    <title>Multi stones bracelet</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.09.47AM.jpg?v=1777407952"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Graceful and stylish, our bracelets are crafted with premium quality materials and adorned with sparkling cubic zirconia for a refined, elegant look. Designed for comfort and durability, each piece is perfect for everyday wear or special occasions and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelets</s:tag>
+    <s:tag>Jewellery</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533863862345</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">2200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533863567433</id>
+    <published>2026-04-29T01:25:27+05:00</published>
+    <updated>2026-04-29T01:25:27+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/flower-bracelet"/>
+    <title>Flower bracelet</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.09.42AM.jpg?v=1777407901"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Graceful and stylish, our bracelets are crafted with premium quality materials and adorned with sparkling cubic zirconia for a refined, elegant look. Designed for comfort and durability, each piece is perfect for everyday wear or special occasions and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelets</s:tag>
+    <s:tag>Jewellery</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533863567433</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">2200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533863272521</id>
+    <published>2026-04-29T01:24:30+05:00</published>
+    <updated>2026-04-29T01:24:30+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/blue-butterfly-bracelet"/>
+    <title>Blue butterfly bracelet</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.09.40AM.jpg?v=1777407840"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Graceful and stylish, our bracelets are crafted with premium quality materials and adorned with sparkling cubic zirconia for a refined, elegant look. Designed for comfort and durability, each piece is perfect for everyday wear or special occasions and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelets</s:tag>
+    <s:tag>Jewellery</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533863272521</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">2200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533857144905</id>
+    <published>2026-04-29T01:05:31+05:00</published>
+    <updated>2026-04-29T01:05:31+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/bow-and-heart-bracelets"/>
+    <title>Bow and heart bracelets</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.06.54AM.jpg?v=1777406648"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1650.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Graceful and stylish, our bracelets are crafted with premium quality materials and adorned with sparkling cubic zirconia for a refined, elegant look. Designed for comfort and durability, each piece is perfect for everyday wear or special occasions and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>• Keep away from water, perfumes, and chemicals  <br>• Store in a dry, soft pouch or box after use  <br>• Clean gently with a soft cloth  <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelets</s:tag>
+    <s:tag>Jewellery</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533857144905</id>
+      <title>Gold</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://kozopk.com/products/15533857144905</id>
+      <title>Silver</title>
+      <s:price currency="PKR">1650.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

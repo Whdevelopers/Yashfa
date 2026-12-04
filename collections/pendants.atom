@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://kozopk.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://kozopk.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://kozopk.com/collections/pendants.atom"/>
+  <title>Kozo</title>
+  <updated>2026-09-05T21:44:36+05:00</updated>
+  <author>
+    <name>Kozo</name>
+  </author>
+  <entry>
+    <id>https://kozopk.com/products/15759170306121</id>
+    <published>2026-09-05T21:44:36+05:00</published>
+    <updated>2026-09-05T21:44:36+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/rotating-necklace"/>
+    <title>Rotating necklace</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/F6F83B7F-B744-42E2-B7A1-FBC6934E83B6.jpg?v=1788626596"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1500.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Delicate and eye catching, our pendants are crafted with premium quality materials and enhanced with sparkling cubic zirconia for a radiant, elegant finish. Perfect for layering or wearing solo, each piece adds a touch of sophistication to any look and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide <br>• Keep away from water, perfumes, and chemicals <br>• Store in a dry, soft pouch or box after use <br>• Clean gently with a soft cloth <br>• Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Pendants</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15759170306121</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1500.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533866680393</id>
+    <published>2026-04-29T01:33:52+05:00</published>
+    <updated>2026-04-29T01:33:52+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/silver-stone-pendent"/>
+    <title>Silver stone pendant</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.10.57AM.jpg?v=1777408414"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1800.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Delicate and eye catching, our pendants are crafted with premium quality materials and enhanced with sparkling cubic zirconia for a radiant, elegant finish. Perfect for layering or wearing solo, each piece adds a touch of sophistication to any look and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>* Keep away from water, perfumes, and chemicals  <br>* Store in a dry, soft pouch or box after use  <br>* Clean gently with a soft cloth  <br>* Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Pendants</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533866680393</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1800.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533853573193</id>
+    <published>2026-04-29T00:53:14+05:00</published>
+    <updated>2026-04-29T00:53:14+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/heart-and-start-pendant-1"/>
+    <title>Heart and star Pendant</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.05.17AM.jpg?v=1777405882"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1800.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Delicate and eye catching, our pendants are crafted with premium quality materials and enhanced with sparkling cubic zirconia for a radiant, elegant finish. Perfect for layering or wearing solo, each piece adds a touch of sophistication to any look and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>* Keep away from water, perfumes, and chemicals  <br>* Store in a dry, soft pouch or box after use  <br>* Clean gently with a soft cloth  <br>* Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Pendants</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533853573193</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1800.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533852491849</id>
+    <published>2026-04-29T00:49:19+05:00</published>
+    <updated>2026-04-29T00:49:19+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/pink-swans-pendant"/>
+    <title>Pink Swans Pendant</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.05.16AM.jpg?v=1777405684"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1800.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Delicate and eye catching, our pendants are crafted with premium quality materials and enhanced with sparkling cubic zirconia for a radiant, elegant finish. Perfect for layering or wearing solo, each piece adds a touch of sophistication to any look and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>* Keep away from water, perfumes, and chemicals  <br>* Store in a dry, soft pouch or box after use  <br>* Clean gently with a soft cloth  <br>* Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Pendants</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533852491849</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1800.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://kozopk.com/products/15533851934793</id>
+    <published>2026-04-29T00:47:19+05:00</published>
+    <updated>2026-04-29T00:47:19+05:00</updated>
+    <link rel="alternate" type="text/html" href="https://kozopk.com/products/key-pendant"/>
+    <title>Key Pendant</title>
+    <s:type></s:type>
+    <s:vendor>Kozo</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0976/1439/7513/files/WhatsAppImage2026-04-29at12.05.13AM.jpg?v=1777405477"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Kozo<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1800.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Delicate and eye catching, our pendants are crafted with premium quality materials and enhanced with sparkling cubic zirconia for a radiant, elegant finish. Perfect for layering or wearing solo, each piece adds a touch of sophistication to any look and comes in premium packaging ideal for gifting.</p>
+<p>Jewelry Care Guide  <br>* Keep away from water, perfumes, and chemicals  <br>* Store in a dry, soft pouch or box after use  <br>* Clean gently with a soft cloth  <br>* Avoid wearing during heavy activities to maintain shine</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Jewellery</s:tag>
+    <s:tag>Pendants</s:tag>
+    <s:variant>
+      <id>https://kozopk.com/products/15533851934793</id>
+      <title>Default Title</title>
+      <s:price currency="PKR">1800.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
